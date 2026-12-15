@@ -1,0 +1,5 @@
+{
+  "shortName": "Heat",
+  "knobs": [{"key": "drive", "label": "Drive"}, {"key": "tone", "label": "Tone"}, {"key": "mix", "label": "Mix"}],
+  "shiftKnobs": [{"key": "preset_pick", "label": "Preset"}, {"key": "character", "label": "Type"}, {"key": "output", "label": "Output"}]
+}
